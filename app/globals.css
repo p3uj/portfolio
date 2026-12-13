@@ -6,7 +6,7 @@
 
 :root {
   --background: #f5f5f7;
-  --primary: var(--color-purple-700);
+  --primary: var(--color-amber-500);
   --primary-25: oklch(49.6% 0.265 301.924 / 0.25);
   --primary-10: oklch(49.6% 0.265 301.924 / 0.1);
   --foreground-primary: var(--color-neutral-50);
@@ -21,6 +21,7 @@
 
   /* Text */
   --primary-text: var(--color-stone-800);
+  --primary-mix-text: #f5f5f7;
   --secondary-text: var(--color-stone-600);
   --title-text: var(--color-purple-700);
 
@@ -98,7 +99,7 @@
 
 .dark {
   --background: var(--color-stone-950);
-  --primary: var(--color-purple-500);
+  --primary: var(--color-amber-400);
   --foreground-primary: var(--color-neutral-50);
   --foreground-secondary: var(--color-neutral-200);
   --foreground-outline: var(--color-neutral-50);
@@ -175,6 +176,10 @@
 
   --sidebar-ring: oklch(0.547 0.021 43.1);
 
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  font-family: var(--font-neue-montreal), sans-serif;
 }
 
 /* Scrollbar */

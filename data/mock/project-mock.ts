@@ -6,7 +6,8 @@ export const PROJECT_MOCK: Project[] = [
     skill_id: [2, 4, 5, 1, 19, 22, 25],
     name: "BizTrend Forecast",
     description:
-      "BizTrend Forecast is a predictive system for the business industry that utilizing data analytics and machine learning to forecast trends such as growth rate, revenue, and least crowded.",
+      // "BizTrend Forecast is a predictive system for the business industry that utilizing data analytics and machine learning to forecast trends such as growth rate, revenue, and least crowded.",
+      "BizTrend Forecast uses machine learning to predict business performance and market trends.",
     type: "web",
     watch_demo_link: "https://youtu.be/3O3qhtrHxSg?si=755AjOTBhFdhQmIe",
     github_link: "https://github.com/p3uj/BizTrend-Forecast",
@@ -16,7 +17,8 @@ export const PROJECT_MOCK: Project[] = [
     skill_id: [21],
     name: "BizTrend Forecast UI/UX Design",
     description:
-      "A desktop-first UI/UX design for a predictive business analytics platform that visualizes industry growth, revenue forecasting, and market competition insights.",
+      // "A desktop-first UI/UX design for a predictive business analytics platform that visualizes industry growth, revenue forecasting, and market competition insights.",
+      "A desktop-first analytics platform for visualizing business growth, revenue forecasts, and market trends.",
     type: "UI/UX",
     live_demo_link:
       "https://www.figma.com/proto/WQ5szT2NbGTrffxfJOmMlV/Business-Industry-Prediction-System?node-id=442-728&page-id=0%3A1&starting-point-node-id=549%3A2464&scaling=min-zoom&content-scaling=fixed&t=SKJgc2hy8t7K7STH-1",
@@ -26,7 +28,8 @@ export const PROJECT_MOCK: Project[] = [
     skill_id: [3, 26, 7, 5, 20, 15],
     name: "RentEase",
     description:
-      "RentEase is a web-based rental platform that helps tenants and landlords connect more easily through property posting, searching, and management features. The system aims to provide a convenient, accessible, and efficient rental experience for users.",
+      // "RentEase is a web-based rental platform that helps tenants and landlords connect more easily through property posting, searching, and management features. The system aims to provide a convenient, accessible, and efficient rental experience for users.",
+      "RentEase is a rental platform that connects tenants and landlords through property listings, search, and management features.",
     type: "web",
     watch_demo_link: "https://youtu.be/4_xOdCWI0bs",
     github_link:

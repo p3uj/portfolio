@@ -41,7 +41,7 @@ export default function Page() {
       {/* <ThemeToggle /> */}
 
       <div className={cn(styles.layout, modalOpen && styles.noScroll)}>
-        <NavBar />
+        {/* <NavBar /> */}
         <main>
           <HeroSection />
           <AboutSection />

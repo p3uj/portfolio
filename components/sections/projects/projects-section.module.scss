@@ -1,5 +1,82 @@
 @use "./../../../styles/" as *;
 
+.projects {
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  position: relative;
+
+  .image_background {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    bottom: 0;
+    align-self: center;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+// ----------------- DARK MODE ----------------- //
+:global(.dark) .projects {
+  background: var(--color-stone-950);
+  isolation: isolate;
+
+  &::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle,
+        #333333 0%,
+        #292929 15%,
+        #202020 30%,
+        #181818 45%,
+        #111111 60%,
+        #0B0B0B 75%,
+        #050505 88%,
+        #000000 100%);
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .image_background {
+    img {
+      filter: grayscale(100%);
+    }
+  }
+
+
+  .image_background,
+  h1,
+  h2,
+  p {
+    z-index: 1;
+  }
+
+}
+
+// ----------------- END DARK MODE ----------------- //
+
+// ----------------- RESPONSIVENESS ----------------- //
+@include responsiveness($breakpoint-sm) {
+  .projects {
+
+    .image_background {
+      height: 95svh;
+      // width: calc(100svh * 656 / 983);
+      width: calc(100svh * 850 / 983);
+      justify-self: center;
+    }
+  }
+}
+
+// ----------------- END RESPONSIVENESS ----------------- //
+
+/*
 .project {
   display: grid;
   grid-template-columns: 1fr;
@@ -386,3 +463,4 @@
     padding-right: 5rem;
   }
 }
+*/

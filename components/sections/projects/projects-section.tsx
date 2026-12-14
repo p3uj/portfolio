@@ -12,6 +12,9 @@ import { SquareArrowOutUpRight } from "lucide-react";
 import { useMediaQuery } from "@/hooks/use-media-query";
 import { useTheme } from "next-themes";
 import { Highlight } from "@/components/animate-ui/primitives/effects/highlight";
+import HeroSection from "./hero-section";
+import ProjectsHeaderSection from "./projects-header-section";
+import ProjectsGridSection from "./projects-grid-section";
 
 interface ProjectProps {
   modalOpen: (value: boolean) => void;
@@ -52,7 +55,45 @@ export default function ProjectsSection({
   // if (!mounted) return null;
 
   return (
-    <section id="project" className={styles.project}>
+    <>
+      <section className={styles.projects}>
+        <picture className={styles.image_background}>
+          <img
+            src="/images/bengie-villesco-project-800.webp"
+            srcSet="
+                    /images/bengie-villesco-project-400.webp 400w,
+                    /images/bengie-villesco-project-800.webp 800w,
+                    /images/bengie-villesco-project-1200.webp 1200w,
+                    /images/bengie-villesco-project-1600.webp 1600w
+                "
+            sizes="
+                    (max-width: 767px) 100vw,
+                    (max-width: 1023px) 80vw,
+                    (max-width: 1439px) 761px,
+                    761px
+                "
+            alt="Bengie Villesco Profile Picture"
+            width="2000"
+            height="2000"
+            fetchPriority="high"
+            decoding="async"
+          />
+        </picture>
+        <HeroSection />
+
+        {/* <div className={styles.projects_content}>
+          <ProjectsHeaderSection />
+          <ProjectsGridSection />
+        </div> */}
+        <ProjectsHeaderSection />
+        <ProjectsGridSection />
+
+
+      </section>
+
+
+      {/* <section id="project" className={styles.project}>
+
       <h1 className={styles.sectionTitle}>Featured Projects</h1>
 
       <section className={styles.tab}>
@@ -151,6 +192,7 @@ export default function ProjectsSection({
           </Card>
         ))}
       </section>
-    </section>
+    </section> */}
+    </>
   );
 }
